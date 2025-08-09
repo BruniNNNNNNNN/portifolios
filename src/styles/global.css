@@ -1,0 +1,63 @@
+/* src/styles/global.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Definição das variáveis para o modo claro */
+:root {
+  --background-color: #f8f9fa;
+  --text-color: #343a40;
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --card-bg: #ffffff;
+  --card-border: #e9ecef;
+  --card-shadow: rgba(0, 0, 0, 0.05);
+  --header-bg: #ffffff;
+  --header-shadow: rgba(0, 0, 0, 0.1);
+  --footer-bg: #212529;
+  --footer-text: #f8f9fa;
+  --form-bg: linear-gradient(145deg, #ffffff, #f1f3f5);
+  --form-border: #e9ecef;
+}
+
+/* Alteração das variáveis para o modo escuro */
+body.dark-mode {
+  --background-color: #1a1a1a;
+  --text-color: #e0e0e0;
+  --primary-color: #64b5f6;
+  --secondary-color: #a0a0a0;
+  --card-bg: #2c2c2c;
+  --card-border: #444;
+  --card-shadow: rgba(0, 0, 0, 0.3);
+  --header-bg: #2c2c2c;
+  --header-shadow: rgba(0, 0, 0, 0.5);
+  --footer-bg: #1a1a1a;
+  --footer-text: #e0e0e0;
+  --form-bg: linear-gradient(145deg, #2c2c2c, #3a3a3a);
+  --form-border: #444;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-color);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-color);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
